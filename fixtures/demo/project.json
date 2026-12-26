@@ -1,0 +1,25 @@
+{
+  "id": "livery-replay-demo-v1",
+  "title": "Formula / 01",
+  "evidence_type": "synthetic_counts",
+  "frame_evidence_available": false,
+  "sponsors": [
+    {"id": "Aster", "priority": 3, "color": "#c5f76f", "eligible_zones": ["L", "N"], "baseline_zone": "L", "locked_zone": null, "max_loss_points": 5},
+    {"id": "Pico", "priority": 2, "color": "#a6b5ff", "eligible_zones": ["L", "N", "C"], "baseline_zone": "N", "locked_zone": null, "max_loss_points": 5},
+    {"id": "Vale", "priority": 1, "color": "#f4c17e", "eligible_zones": ["W"], "baseline_zone": "W", "locked_zone": "W", "max_loss_points": 5}
+  ],
+  "zones": [
+    {"id": "L", "name": "Left sidepod"},
+    {"id": "N", "name": "Nose"},
+    {"id": "C", "name": "Upper cowl"},
+    {"id": "W", "name": "Rear wing"}
+  ],
+  "sample_counts": {"vertical": 20, "photo": 10},
+  "counts": {
+    "Aster": {"L": [3, 8], "N": [15, 5]},
+    "Pico": {"L": [2, 6], "N": [14, 6], "C": [13, 6]},
+    "Vale": {"W": [6, 4]}
+  },
+  "default_scenario": {"vertical_share": 60, "photo_min": 0, "max_loss_points": 5, "locked": false},
+  "disclaimer": "Fictional sponsors and synthetic aggregate counts. The 3D car is an illustrative preview, not scoring evidence. No individual frames, audience exposure, commercial value or production approval are established."
+}

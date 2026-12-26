@@ -1,0 +1,11 @@
+node_modules/
+.pnpm-store/
+.hosted/
+apps/viewer/dist/
+data/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+test-results/
+*.log

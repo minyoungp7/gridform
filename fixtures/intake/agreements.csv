@@ -1,0 +1,4 @@
+sponsor_id,art_id,priority,eligible_zones,baseline_zone,locked_zone,max_loss_points,terms
+Aster,art_a,3,L|N,L,,5,
+Pico,art_p,2,N|L,N,,5,
+Vale,art_v,1,W,W,W,5,
