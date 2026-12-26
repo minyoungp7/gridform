@@ -1,0 +1,39 @@
+{
+  "name": "livery-replay",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config apps/viewer/vite.config.ts",
+    "build": "tsc -p apps/viewer/tsconfig.json && vite build --config apps/viewer/vite.config.ts",
+    "build:public": "tsc -p apps/viewer/tsconfig.json && vite build --config apps/viewer/vite.config.ts --mode hosted --outDir ../../.hosted/livery-replay/dist && python3 -m scripts.public_demo",
+    "start": "python3 -m services.project.server --port 8000",
+    "test": "python3 -m unittest discover -s tests -v",
+    "test:browser": "pnpm build && node tests/browser.mjs",
+    "renderer:install": "playwright-core install chromium --only-shell",
+    "test:renderer": "node workers/render/worker.mjs --controls",
+    "format": "prettier --write apps/viewer/src tests/*.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.0",
+    "@fontsource/barlow-condensed": "^5.2.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "0.183.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.183.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "playwright-core": "1.65.2",
+    "prettier": "^3.5.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "packageManager": "pnpm@11.25.0"
+}

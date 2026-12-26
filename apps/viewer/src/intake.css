@@ -1,0 +1,355 @@
+.intake header {
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+.intake-bar,
+.intake-row,
+.intake-bar a,
+.intake-tabs,
+.verified,
+.art-row,
+.length,
+.fit-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.intake-bar {
+  width: min(94%, 1520px);
+  margin: auto;
+  min-height: 68px;
+  flex-wrap: wrap;
+  padding: 12px 0;
+}
+.intake-bar b {
+  margin-right: auto;
+  border-left: 1px solid var(--line);
+  padding-left: 14px;
+}
+.intake-bar a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 13px;
+  gap: 6px;
+}
+.intake-bar a:hover {
+  color: var(--deepred);
+}
+.intake-bar select {
+  max-width: min(32vw, 440px);
+}
+.file-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  overflow: hidden;
+  font-weight: 560;
+}
+.file-button input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+}
+.file-button:focus-within {
+  outline: 2px solid var(--red);
+}
+.intake .verified {
+  color: var(--mint);
+  background: #def2e9;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+  gap: 5px;
+  font-weight: 600;
+}
+.intake select,
+.intake input:not([type='file']):not([type='checkbox']),
+.intake textarea {
+  border: 1px solid #d6dbe3;
+  border-radius: 8px;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+  padding: 9px 10px;
+}
+.intake select {
+  min-width: 0;
+  cursor: pointer;
+}
+.intake .page-heading {
+  padding-bottom: 10px;
+}
+.intake main {
+  padding-bottom: 64px;
+  max-width: 1340px;
+}
+.import-guide {
+  font-size: 13px;
+  margin-bottom: 20px;
+  color: var(--muted);
+}
+.import-guide summary {
+  cursor: pointer;
+  width: fit-content;
+}
+.import-guide p {
+  max-width: 80ch;
+  margin: 10px 0;
+}
+.intake-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(395px, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+.intake-grid > div {
+  min-width: 0;
+}
+.intake-row {
+  padding: 15px 20px;
+  flex-wrap: wrap;
+}
+.intake-row h2,
+.intake-row select:first-child {
+  margin-right: auto;
+}
+.intake-row h2 svg {
+  width: 18px;
+}
+.intake-stage {
+  background: #222932;
+  min-height: 285px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+.intake-stage > div {
+  overflow: hidden;
+  background: radial-gradient(ellipse at 50% 30%, #74808c, #3a444e 70%, #303840);
+}
+.intake-stage canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.intake-stage p {
+  color: white;
+  padding: 18px;
+}
+.crop-boundary {
+  position: absolute;
+  outline: 1px solid white;
+  box-shadow: 0 0 0 1200px #080f1f63;
+}
+.intake-tabs {
+  padding: 0 18px;
+  border-bottom: 1px solid var(--line);
+  justify-content: space-between;
+  gap: 3px;
+}
+.intake-tabs button {
+  height: 51px;
+  border-bottom: 2px solid transparent;
+  font-size: 13px;
+  color: var(--muted);
+}
+.intake-tabs button[aria-pressed='true'] {
+  border-color: var(--red);
+  color: var(--ink);
+}
+.intake article,
+.intake .editor,
+.intake-review {
+  padding: 18px 20px;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.intake article p {
+  margin: 3px 0;
+}
+.intake .length {
+  padding: 13px 0;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.length b {
+  font-size: 22px;
+  letter-spacing: -0.04em;
+}
+.length span {
+  font-size: 12px;
+  color: var(--mint);
+}
+.intake article code {
+  display: block;
+  color: #717988;
+  font: 11px/1.55 var(--mono);
+  margin-top: 8px;
+  word-break: break-all;
+}
+.art-row {
+  margin-bottom: 9px;
+}
+.intake article img {
+  width: 94px;
+  height: 46px;
+  object-fit: contain;
+  background: #272c36;
+  border-radius: 6px;
+  padding: 8px;
+}
+.art-row h3 {
+  margin: 0;
+}
+.intake pre {
+  font: 12px/1.8 var(--mono);
+  background: var(--paper);
+  padding: 12px;
+  border-radius: 8px;
+  white-space: pre-wrap;
+}
+.intake-review {
+  margin-top: 18px;
+}
+.intake-review h2 {
+  margin-bottom: 12px;
+}
+.intake .rule {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+}
+.intake .rule > div {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+.intake .rule p {
+  font-size: 12px;
+}
+.intake .lock-pill {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+}
+.intake-review label,
+.editor label {
+  display: block;
+  font-weight: 550;
+  font-size: 13px;
+  margin: 10px 0 12px;
+}
+.intake-review input:not([type='checkbox']),
+.intake textarea {
+  width: 100%;
+  margin-top: 7px;
+  cursor: text;
+}
+.intake textarea {
+  font: 12px/1.6 var(--mono);
+  min-height: 390px;
+  resize: vertical;
+  tab-size: 2;
+}
+.intake-review .signoff {
+  display: flex;
+  gap: 6px;
+  align-items: flex-start;
+  font-weight: 450;
+}
+.intake .selected {
+  background: #fff0e8;
+  color: #b82c16;
+  border-color: #ffcfbf;
+}
+.intake-review > p,
+.intake .editor p {
+  margin-top: 12px;
+}
+.intake .fit-row {
+  justify-content: space-between;
+  width: 100%;
+  padding: 9px 10px;
+  font-size: 13px;
+  border-radius: 6px;
+  margin: 5px 0;
+  background: #f5f6f9;
+}
+.intake .fit-row.selected,
+.intake .fit-row:hover {
+  color: #ae3017;
+  background: #fff0e8;
+}
+.intake .fit-row span {
+  font-size: 12px;
+}
+@media (max-width: 950px) {
+  .intake-grid {
+    grid-template-columns: 1fr;
+  }
+  .intake-bar select {
+    max-width: 100%;
+    order: 3;
+    width: 100%;
+  }
+  .intake-row {
+    padding: 14px;
+    gap: 8px;
+  }
+  .intake-stage {
+    min-height: 0;
+  }
+  .intake-row select {
+    max-width: 100%;
+  }
+}
+@media (max-width: 490px) {
+  .intake-bar {
+    gap: 9px;
+  }
+  .intake-bar b {
+    flex: 1 0 50%;
+  }
+  .intake-bar .button {
+    flex: 1;
+    font-size: 12px;
+    padding: 0 6px;
+  }
+  .intake-row h2 {
+    width: 100%;
+  }
+  .intake-tabs {
+    padding: 0 10px;
+  }
+  .intake-tabs button {
+    font-size: 11px;
+  }
+  .intake .editor,
+  .intake article,
+  .intake-review {
+    padding: 14px;
+  }
+}
+.intake .layouts {
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+}
+.intake .layouts label {
+  width: 100%;
+  font-weight: 600;
+}
+.intake .layouts select {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+  font-weight: 450;
+}
+.intake .rule {
+  overflow-wrap: anywhere;
+}

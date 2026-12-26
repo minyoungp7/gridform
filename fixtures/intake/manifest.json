@@ -1,0 +1,285 @@
+{
+  "project_id": "Formula-01",
+  "owner": "Livery Replay sample",
+  "car": {
+    "version": "body-1",
+    "permission": "Original Livery Replay test geometry for local review",
+    "units": "m",
+    "forward": "+Z",
+    "up": "+Y",
+    "origin": [
+      0,
+      0,
+      0
+    ],
+    "length_mm": 3938
+  },
+  "artwork": {
+    "art_a": {
+      "version": "1",
+      "permission": "Original fictional Aster mark for local testing",
+      "minimum_mm": [
+        100,
+        25
+      ]
+    },
+    "art_p": {
+      "version": "1",
+      "permission": "Original fictional Pico mark for local testing",
+      "minimum_mm": [
+        100,
+        25
+      ]
+    },
+    "art_v": {
+      "version": "1",
+      "permission": "Original fictional Vale mark for local testing",
+      "minimum_mm": [
+        100,
+        25
+      ]
+    }
+  },
+  "protected": [
+    {
+      "mesh": "part_0",
+      "triangles": [
+        0,
+        1
+      ],
+      "reason": "Floor edge"
+    }
+  ],
+  "zones": {
+    "L": {
+      "mesh": "sidepod",
+      "triangles": [
+        0,
+        1
+      ],
+      "center_m": [
+        0.746,
+        0.396,
+        -0.35
+      ],
+      "right": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "size_mm": [
+        876,
+        164
+      ],
+      "clear_mm": 10,
+      "conflicts": []
+    },
+    "W": {
+      "mesh": "wing",
+      "triangles": [
+        0,
+        1
+      ],
+      "center_m": [
+        0.852,
+        0.98,
+        -1.62
+      ],
+      "right": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "size_mm": [
+        546,
+        276
+      ],
+      "clear_mm": 10,
+      "conflicts": []
+    },
+    "N": {
+      "mesh": "nose",
+      "triangles": [
+        0,
+        1
+      ],
+      "center_m": [
+        0,
+        0.481,
+        1
+      ],
+      "right": [
+        1,
+        0,
+        0
+      ],
+      "up": [
+        0,
+        0.143,
+        -0.989722688
+      ],
+      "size_mm": [
+        238,
+        516
+      ],
+      "clear_mm": 10,
+      "conflicts": []
+    }
+  },
+  "fits": {
+    "Aster": {
+      "L": [
+        540,
+        0,
+        0
+      ],
+      "N": [
+        208,
+        0,
+        0
+      ]
+    },
+    "Pico": {
+      "N": [
+        200,
+        0,
+        0
+      ],
+      "L": [
+        440,
+        0,
+        0
+      ]
+    },
+    "Vale": {
+      "W": [
+        440,
+        0,
+        0
+      ]
+    }
+  },
+  "pack": {
+    "id": "studio-2",
+    "permission": "Original hypothetical views",
+    "shots": [
+      {
+        "shot_id": "side",
+        "channel": "photo",
+        "source_kind": "hypothetical",
+        "camera_m": [
+          7,
+          1.35,
+          0.55
+        ],
+        "look_at_m": [
+          0,
+          0.48,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "vertical_fov_deg": 24,
+        "source_px": [
+          3840,
+          2160
+        ],
+        "crop_xywh_px": [
+          0,
+          0,
+          3840,
+          2160
+        ],
+        "output_px": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "shot_id": "approach",
+        "channel": "vertical",
+        "source_kind": "hypothetical",
+        "camera_m": [
+          2.2,
+          2.7,
+          6
+        ],
+        "look_at_m": [
+          0,
+          0.48,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "vertical_fov_deg": 26.5765,
+        "source_px": [
+          3840,
+          2400
+        ],
+        "crop_xywh_px": [
+          1312,
+          120,
+          1215,
+          2160
+        ],
+        "output_px": [
+          1080,
+          1920
+        ],
+        "time_ms": 0,
+        "duration_ms": 1000
+      },
+      {
+        "shot_id": "wing",
+        "channel": "photo",
+        "source_kind": "hypothetical",
+        "camera_m": [
+          4,
+          2,
+          -5
+        ],
+        "look_at_m": [
+          0,
+          0.48,
+          0
+        ],
+        "up": [
+          0,
+          1,
+          0
+        ],
+        "vertical_fov_deg": 24,
+        "source_px": [
+          3840,
+          2160
+        ],
+        "crop_xywh_px": [
+          0,
+          0,
+          3840,
+          2160
+        ],
+        "output_px": [
+          1920,
+          1080
+        ]
+      }
+    ]
+  }
+}

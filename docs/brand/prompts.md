@@ -1,0 +1,11 @@
+# Livery Replay logo studies
+
+Both designs use the original orange LR monogram as the reference image in the built-in ImageGen tool.
+
+## Layered frames
+
+Use case: logo-brand. Create a new standalone symbol for Livery Replay, a camera visibility tool. Reference image: existing logo, use its distinctive red-orange as the only brand color, discard the letters completely. Art direction: Minimal, understated, sculptural, intelligent San Francisco AI research startup. A single iconic abstract symbol made of three identical bold vermilion rounded frames fanned gently in space around a shared lower-left pivot, like three offset exposures of the same camera frame at different moments in time. Use precise continuous sweeping curves. Their overlaps merge into one confident red-orange silhouette, with clean even warm-white negative-space slits between the layers. The mark should have the simplicity of a modernist printmaker's stamp. Simple, geometric, legible at 24px, considered asymmetry. No monogram, no text of any kind, no arrows, no racing stripes, no enclosing badge, no sparkle, no gradient, no stroke outlines or shadows. Flat solid #F24926 on uniform warm near-white #FCFAF6 full bleed square background, one centered mark occupying 61% of the canvas width. Finished avatar only.
+
+## Replay loop
+
+Redesign the attached Livery Replay logo into a distinctive, minimal San Francisco AI startup symbol for a square LinkedIn avatar. Keep its vermilion brand color but invert the palette. Use a solid edge-to-edge vivid orange-red #EF482B field and one warm ivory #FFFAF0 mark. Reimagine LR as an abstract, compact, upright geometric ligature with a clever negative-space cut. Explore the shape of two nested camera-frame corners flowing into a single rounded replay loop and a short diagonal R leg. Make the L and R subtle discoveries. Choose a simple, iconic silhouette with bold even strokes, open counters, precise circular bends and crisp flat terminals. Quiet, confident and optically balanced like a great Swiss design studio identity. Center the mark at about 60% of the square width with ample clear space on all sides. Flat two-color vector aesthetic. No racing italics, speed stripes, AI sparkles, gradients, shadows, grain, borders, lettering outside the mark, mockups or presentations. Deliver one finished square logo.
